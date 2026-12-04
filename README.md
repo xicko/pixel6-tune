@@ -26,6 +26,11 @@ the caps only ever pull a limit down, so thermal throttling still wins, and the 
 
 reboot after editing the config. the module's action button in magisk shows its state and live values.
 
+## extras
+
+- `extras/compile-apps.sh` - compiles every user app with the speed filter (root)
+- `extras/settings.sh` - 0.5x animations and no background wi-fi/bluetooth scanning (no root)
+
 ## build
 
 ```
