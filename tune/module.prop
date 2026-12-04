@@ -1,0 +1,6 @@
+id=pixel6-tune
+name=Pixel 6 Tune
+version=v2.1
+versionCode=6
+author=xicko
+description=Battery-leaning CPU/GPU caps and low-overhead kernel tweaks
